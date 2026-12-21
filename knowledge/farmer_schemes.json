@@ -1,0 +1,86 @@
+
+{
+  "topic": "farmer_welfare_schemes",
+  "state": "Madhya Pradesh",
+  "language": ["Hindi", "English"],
+  "last_verified": "2026-12-16",
+  "purpose": "Help farmers discover official income support schemes and find application and status services.",
+  "schemes": [
+    {
+      "name": "PM-KISAN Samman Nidhi",
+      "level": "Central Government",
+      "benefit": "Eligible landholding farmer families receive Rs. 6000 per year in three equal installments of Rs. 2000.",
+      "eligibility": [
+        "The scheme is for eligible landholding farmer families with cultivable land recorded in state land records.",
+        "Certain higher-economic-status categories are excluded.",
+        "Institutional landholders are excluded.",
+        "Government employees in specified categories, income-tax payers and certain professionals are among the exclusion categories.",
+        "Eligibility must be confirmed using the current official guidelines."
+      ],
+      "official_services": [
+        {
+          "name": "PM-KISAN Official Portal",
+          "url": "https://pmkisan.gov.in/",
+          "use": "Official scheme information, beneficiary services and status facilities."
+        }
+      ],
+      "important_notes": [
+        "e-KYC is mandatory for registered PM-KISAN farmers according to the official portal.",
+        "Do not guarantee eligibility based only on land ownership.",
+        "Do not claim that an installment has been released without verified status."
+      ]
+    },
+    {
+      "name": "Mukhyamantri Kisan Kalyan Yojana",
+      "name_hindi": "मुख्यमंत्री किसान कल्याण योजना",
+      "level": "Madhya Pradesh Government",
+      "benefit": "The MP government scheme page lists Rs. 6000 per year in three equal installments, in addition to eligible PM-KISAN benefits.",
+      "eligibility": [
+        "The scheme page applies PM-KISAN eligibility conditions.",
+        "The beneficiary category is landholding farmers.",
+        "Individual eligibility must be confirmed through the responsible government authority."
+      ],
+      "application_guidance": "The MP government scheme page says eligible farmers can submit an application through the concerned Patwari. Confirm the current procedure before visiting.",
+      "official_services": [
+        {
+          "name": "SAARA MP",
+          "url": "https://saara.mp.gov.in/",
+          "use": "Official MP portal linked from the scheme information."
+        },
+        {
+          "name": "MP Government Scheme Details",
+          "url": "https://cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=606",
+          "use": "Official scheme description and eligibility information."
+        }
+      ],
+      "important_notes": [
+        "The MP scheme page was last updated on 28 August 2024. Confirm current rules before presenting them as current.",
+        "Do not guarantee eligibility or payment."
+      ]
+    }
+  ],
+  "safety_rules": [
+    "Never ask users to share Aadhaar numbers, OTPs, passwords or bank account details in chat.",
+    "Never invent eligibility, deadlines, documents or payment status.",
+    "Direct users to official government services for verification.",
+    "Clearly distinguish Central Government and Madhya Pradesh Government schemes."
+  ],
+  "sources": [
+    {
+      "publisher": "Department of Agriculture and Farmers Welfare, Government of India",
+      "url": "https://pmkisan.gov.in/",
+      "checked_on": "2026-12-16"
+    },
+    {
+      "publisher": "Government of India, PM-KISAN Operational Guidelines",
+      "url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines(English).pdf",
+      "checked_on": "2026-12-16"
+    },
+    {
+      "publisher": "Government of Madhya Pradesh, CM Helpline Scheme Dashboard",
+      "url": "https://cmhelpline.mp.gov.in/Schmedetail.aspx?Schemeid=606",
+      "source_last_updated": "2024-08-28",
+      "checked_on": "2026-12-16"
+    }
+  ]
+}

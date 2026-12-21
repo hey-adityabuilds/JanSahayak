@@ -1,0 +1,43 @@
+
+{
+  "topic": "old_age_pension_payment_or_status_help",
+  "state": "Madhya Pradesh",
+  "language": ["Hindi", "English"],
+  "last_verified": "2026-12-12",
+  "purpose": "Help users find official pension application and pension-history services.",
+  "official_services": [
+    {
+      "name": "MP State Social Security Portal",
+      "url": "https://socialsecurity.mp.gov.in/",
+      "use": "Official portal for social security pension services."
+    },
+    {
+      "name": "Track Pension Application",
+      "url": "https://socialsecurity.mp.gov.in/Reports/MemberDetails/TrackStatusofPensionApplication_Public.aspx",
+      "use": "Public pension application status lookup. Search result indicates Member ID is used."
+    },
+    {
+      "name": "Online Pension Request",
+      "url": "https://socialsecurity.mp.gov.in/PensionManagement/Public/Online_Request_For_pension.aspx",
+      "use": "Official online pension request service."
+    },
+    {
+      "name": "Pension History",
+      "url": "https://socialsecurity.mp.gov.in/OnlineServices/Public/MemberPensionsHistory.aspx",
+      "use": "Official pension history/passbook service."
+    }
+  ],
+  "safety_rules": [
+    "Do not claim a payment is approved or rejected without verified status.",
+    "Do not invent pension amounts, eligibility rules, processing timelines, or grievance contacts.",
+    "Never ask the user to share Aadhaar, bank account details, OTP, or passwords in chat.",
+    "If portal information is unavailable, advise the user to confirm through an official department channel."
+  ],
+  "sources": [
+    {
+      "publisher": "Government of Madhya Pradesh, Social Security Portal",
+      "url": "https://socialsecurity.mp.gov.in/",
+      "checked_on": "2026-12-12"
+    }
+  ]
+}

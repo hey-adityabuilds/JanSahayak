@@ -1,0 +1,125 @@
+
+{
+  "topic": "ration_and_food_security",
+  "state": "Madhya Pradesh",
+  "language": ["Hindi", "English"],
+  "last_verified": "2026-12-16",
+  "purpose": "Help eligible families understand food security benefits, ration eligibility slips and where to seek help for ration-related problems.",
+  "beneficiary_categories": [
+    {
+      "name": "Antyodaya Anna Yojana",
+      "short_name": "AAY",
+      "description": "For the poorest and most vulnerable eligible households."
+    },
+    {
+      "name": "Priority Household",
+      "short_name": "PHH",
+      "description": "Households identified by the state government as eligible under the National Food Security Act."
+    }
+  ],
+  "benefits": [
+    {
+      "name": "Pradhan Mantri Garib Kalyan Anna Yojana",
+      "description": "Eligible AAY and PHH beneficiaries receive free food grains under the current government food security arrangement.",
+      "eligibility": "Only households covered under the applicable NFSA beneficiary categories are entitled.",
+      "important_note": "The applicable quantity and entitlement depend on the beneficiary category and official allocation. Do not promise benefits to unverified households."
+    }
+  ],
+  "common_problems": [
+    {
+      "problem": "Ration not received",
+      "guidance": "Check the beneficiary and distribution information through official food distribution services. If unresolved, contact the Food Department or grievance authority."
+    },
+    {
+      "problem": "Less ration received",
+      "guidance": "The beneficiary can raise a complaint with the Food Department about the quantity distributed."
+    },
+    {
+      "problem": "Name missing from eligibility slip",
+      "guidance": "The official MP e-Service portal lists a service for adding members to an eligibility slip."
+    },
+    {
+      "problem": "Name needs to be removed",
+      "guidance": "The official MP e-Service portal lists a service for removing members from an eligibility slip."
+    },
+    {
+      "problem": "Lost or damaged eligibility slip",
+      "guidance": "The MP e-Service portal lists a service for duplicate NFSA eligibility slip issuance."
+    },
+    {
+      "problem": "Ration dealer refusing distribution",
+      "guidance": "The beneficiary can approach the Food Department grievance system or CM Helpline."
+    },
+    {
+      "problem": "Ration shop related complaint",
+      "guidance": "The official NFSA Madhya Pradesh page provides links to the state's food distribution and grievance services."
+    }
+  ],
+  "official_services": [
+    {
+      "name": "MP Ration Mitra",
+      "url": "https://rationmitra.nic.in/",
+      "use": "Madhya Pradesh food security portal. Provides beneficiary and eligibility slip related services."
+    },
+    {
+      "name": "MP Government e-Service Portal",
+      "url": "https://services.mp.gov.in/eservice/eServices?srvs=22",
+      "use": "Lists services including duplicate eligibility slips and adding or removing family members."
+    },
+    {
+      "name": "NFSA Madhya Pradesh",
+      "url": "https://nfsa.gov.in/State/MP",
+      "use": "Official state information for food security, ration cards, fair price shops and department contacts."
+    },
+    {
+      "name": "MP Food Department",
+      "url": "http://www.food.mp.gov.in",
+      "use": "Official Madhya Pradesh Food, Civil Supplies and Consumer Protection Department website."
+    },
+    {
+      "name": "MP CM Helpline",
+      "url": "https://cmhelpline.mp.gov.in/",
+      "use": "State grievance registration and tracking."
+    }
+  ],
+  "helplines": [
+    {
+      "number": "1967",
+      "use": "Food and Public Distribution helpdesk listed for Madhya Pradesh on the NFSA portal."
+    },
+    {
+      "number": "181",
+      "use": "Madhya Pradesh CM Helpline."
+    }
+  ],
+  "safety_rules": [
+    "Do not guarantee ration eligibility based only on income or poverty.",
+    "Do not confuse AAY and PHH categories.",
+    "Do not invent required documents, application deadlines or entitlement quantities.",
+    "Never ask users to share Aadhaar numbers, OTPs or passwords in chat.",
+    "Do not claim that a ration complaint has been filed or resolved.",
+    "Direct users to official government services for verification."
+  ],
+  "sources": [
+    {
+      "publisher": "National Food Security Act Portal, Government of India",
+      "url": "https://nfsa.gov.in/State/MP",
+      "checked_on": "2026-12-16"
+    },
+    {
+      "publisher": "District Administration Damoh, Government of Madhya Pradesh",
+      "url": "https://damoh.nic.in/en/rationmitra/",
+      "checked_on": "2026-12-16"
+    },
+    {
+      "publisher": "MP Government e-Service Portal",
+      "url": "https://services.mp.gov.in/eservice/eServices?srvs=22",
+      "checked_on": "2026-12-16"
+    },
+    {
+      "publisher": "District Administration Ujjain, Government of Madhya Pradesh",
+      "url": "https://ujjain.nic.in/en/scheme/pradhan-mantri-garib-kalyan-yojana/",
+      "checked_on": "2026-12-16"
+    }
+  ]
+}

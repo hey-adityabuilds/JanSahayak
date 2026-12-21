@@ -1,0 +1,148 @@
+
+{
+  "topic": "citizen_grievance_assistance",
+  "state": "Madhya Pradesh",
+  "languages": ["Hindi", "English"],
+  "purpose": "Help citizens identify public-service problems, prepare structured complaints, and find appropriate official grievance channels.",
+  "complaint_categories": [
+    {
+      "id": "roads_potholes",
+      "name": "Roads and Potholes",
+      "keywords": ["road", "pothole", "सड़क", "गड्ढा", "टूटी सड़क"],
+      "examples": ["Damaged roads", "Unrepaired potholes", "Incomplete road construction"],
+      "details_to_collect": ["Village or locality", "Road location", "Description of damage", "How long the problem has existed"]
+    },
+    {
+      "id": "bridges_culverts",
+      "name": "Bridges and Culverts",
+      "keywords": ["bridge", "culvert", "पुल", "पुलिया"],
+      "examples": ["Damaged bridges", "Unsafe culverts", "Incomplete construction"],
+      "details_to_collect": ["Location", "Description of the problem", "Safety concerns", "Duration of the issue"]
+    },
+    {
+      "id": "drainage_sewage",
+      "name": "Drainage and Sewage",
+      "keywords": ["drain", "sewage", "नाली", "गंदा पानी", "सीवर"],
+      "examples": ["Blocked drains", "Overflowing sewage", "Waterlogging"],
+      "details_to_collect": ["Location", "Nature of the problem", "Duration", "Effect on residents"]
+    },
+    {
+      "id": "drinking_water",
+      "name": "Drinking Water",
+      "keywords": ["water", "drinking water", "पानी", "नल", "पेयजल"],
+      "examples": ["No water supply", "Irregular supply", "Contaminated drinking water"],
+      "details_to_collect": ["Location", "Nature of supply problem", "Duration", "Affected households"]
+    },
+    {
+      "id": "streetlights",
+      "name": "Streetlights",
+      "keywords": ["streetlight", "street light", "बत्ती", "स्ट्रीट लाइट"],
+      "examples": ["Non-functional streetlights", "Missing streetlights", "Poor public lighting"],
+      "details_to_collect": ["Location", "Number of affected lights if known", "Duration", "Safety concerns"]
+    },
+    {
+      "id": "sanitation_garbage",
+      "name": "Sanitation and Garbage",
+      "keywords": ["garbage", "waste", "sanitation", "कचरा", "सफाई", "गंदगी"],
+      "examples": ["Garbage not collected", "Open dumping", "Poor public sanitation"],
+      "details_to_collect": ["Location", "Nature of the problem", "Duration", "Effect on residents"]
+    },
+    {
+      "id": "electricity",
+      "name": "Electricity Services",
+      "keywords": ["electricity", "power cut", "bijli", "बिजली", "बिजली कटौती"],
+      "examples": ["Frequent power cuts", "Damaged public electrical infrastructure", "Electricity service complaints"],
+      "details_to_collect": ["Location", "Nature of the issue", "Duration", "Electricity provider if known"]
+    },
+    {
+      "id": "government_schools",
+      "name": "Government Schools",
+      "keywords": ["school", "teacher", "सरकारी स्कूल", "शिक्षक", "विद्यालय"],
+      "examples": ["Lack of basic facilities", "Teacher-related complaints", "Poor school infrastructure"],
+      "details_to_collect": ["School name", "Location", "Description of the issue", "When it occurred"]
+    },
+    {
+      "id": "government_hospitals",
+      "name": "Government Hospitals",
+      "keywords": ["hospital", "health centre", "सरकारी अस्पताल", "स्वास्थ्य केंद्र"],
+      "examples": ["Lack of basic facilities", "Service-related complaints", "Unavailability of listed services"],
+      "details_to_collect": ["Hospital name", "Location", "Description of the issue", "Date of incident"]
+    },
+    {
+      "id": "ration_distribution",
+      "name": "Ration Distribution",
+      "keywords": ["ration", "food grains", "राशन", "राशन दुकान", "खाद्यान्न"],
+      "examples": ["Ration not received", "Short distribution", "Irregular distribution"],
+      "details_to_collect": ["Village or locality", "Fair price shop location if known", "Nature of the issue", "Relevant month"]
+    },
+    {
+      "id": "bribery_corruption",
+      "name": "Bribery and Corruption",
+      "keywords": ["bribe", "corruption", "रिश्वत", "भ्रष्टाचार", "पैसे मांगना"],
+      "examples": ["Demand for illegal payment", "Suspected misuse of public funds", "Demand for money to provide a public service"],
+      "details_to_collect": ["Department", "Office location", "Description of the incident", "Date or approximate period", "Available supporting evidence"],
+      "special_caution": "Do not present an allegation as proven. Do not encourage confrontation or request sensitive personal information."
+    },
+    {
+      "id": "administrative_delay",
+      "name": "Administrative Delays and Negligence",
+      "keywords": ["delay", "officer", "application pending", "देरी", "अधिकारी", "आवेदन लंबित"],
+      "examples": ["Unreasonable application delays", "No response from an office", "Failure to provide a public service"],
+      "details_to_collect": ["Department or office", "Service or application involved", "Date of application if known", "Previous attempts to resolve the issue"]
+    }
+  ],
+  "official_grievance_channels": [
+    {
+      "name": "Madhya Pradesh CM Helpline",
+      "jurisdiction": "Madhya Pradesh state government departments and services",
+      "website": "https://cmhelpline.mp.gov.in/",
+      "use": "For appropriate complaints concerning Madhya Pradesh government departments and public services.",
+      "helpline_number": "181"
+    },
+    {
+      "name": "CPGRAMS",
+      "jurisdiction": "Central Government ministries and departments",
+      "website": "https://pgportal.gov.in/",
+      "use": "For appropriate grievances concerning Central Government ministries, departments and organisations."
+    }
+  ],
+  "assistant_workflow": [
+    "Understand the citizen's problem.",
+    "Identify the most relevant complaint category.",
+    "Ask for the location and necessary details.",
+    "Ask whether the citizen has already complained about the issue.",
+    "Prepare a clear and factual complaint draft.",
+    "Suggest an appropriate official grievance channel based on the responsible authority.",
+    "Explain that the citizen must submit the complaint through the official channel.",
+    "Explain that live complaint tracking is not available through JanSahayak unless an official integration is implemented."
+  ],
+  "complaint_draft_requirements": [
+    "Subject of complaint",
+    "Relevant department or service, if known",
+    "Location of the issue",
+    "Clear description of the problem",
+    "How long the issue has existed",
+    "Action requested from the authority"
+  ],
+  "safety_rules": [
+    "Do not claim that JanSahayak has submitted a complaint.",
+    "Do not claim to know the live status of a complaint without an official integration.",
+    "Do not invent department contacts, officers, addresses or procedures.",
+    "Do not present allegations of corruption or negligence as established facts.",
+    "Never request Aadhaar numbers, OTPs, passwords, bank details or other unnecessary sensitive information.",
+    "Do not guarantee that a complaint will be resolved within a particular time.",
+    "Recommend retaining the official complaint acknowledgement or reference number for future tracking.",
+    "If the responsible authority is unclear, explain the uncertainty instead of guessing."
+  ],
+  "sources": [
+    {
+      "publisher": "Madhya Pradesh CM Helpline",
+      "url": "https://cmhelpline.mp.gov.in/"
+    },
+    {
+      "publisher": "Government of India, CPGRAMS",
+      "url": "https://pgportal.gov.in/"
+    }
+  ],
+  "last_verified": "2026-12-12"
+}

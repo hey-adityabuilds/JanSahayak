@@ -1,0 +1,105 @@
+
+{
+  "topic": "public_infrastructure_transparency",
+  "languages": ["Hindi", "English"],
+  "purpose": "Guide citizens in finding public information about government infrastructure projects, tenders, contractors, project costs, construction progress and maintenance responsibilities.",
+  "information_sources": [
+    {
+      "name": "Central Public Procurement Portal",
+      "url": "https://eprocure.gov.in/cppp/",
+      "tender_search_url": "https://eprocure.gov.in/cppp/tendersearch",
+      "bid_awards_url": "https://eprocure.gov.in/cppp/resultoftenders",
+      "use": "Search public procurement tenders and available contract award information.",
+      "available_information": [
+        "Tender details",
+        "Selected bidder name where published",
+        "Contract date where published",
+        "Contract value where published",
+        "Tender and contract documents where available"
+      ],
+      "limitations": "Information availability depends on the organisation and whether award details have been published."
+    },
+    {
+      "name": "PMGSY OMMAS",
+      "url": "https://omms.nic.in/",
+      "use": "Find monitoring and project information relating to roads constructed under Pradhan Mantri Gram Sadak Yojana.",
+      "available_information": [
+        "PMGSY road project information",
+        "Physical progress where recorded",
+        "Financial progress where recorded",
+        "Quality monitoring information where available",
+        "Project and maintenance information where available"
+      ],
+      "limitations": "This source is specific to PMGSY projects. It is not a database of every road in India."
+    },
+    {
+      "name": "eGramSwaraj",
+      "url": "https://egramswaraj.gov.in/",
+      "use": "A government platform relevant to Panchayat planning and accounting information.",
+      "limitations": "Available information depends on the Panchayat and records published on the platform."
+    }
+  ],
+  "important_project_fields": [
+    "Project name and location",
+    "Project identification number",
+    "Responsible department",
+    "Implementing agency",
+    "Tender identification number",
+    "Selected contractor or company",
+    "Estimated project cost",
+    "Sanctioned amount",
+    "Tender value",
+    "Contract value",
+    "Actual expenditure or payments where published",
+    "Work order date",
+    "Original completion deadline",
+    "Revised completion deadline",
+    "Recorded project progress",
+    "Maintenance and defect liability conditions"
+  ],
+  "financial_information_rules": [
+    "Estimated cost, sanctioned amount, tender value, contract value and actual expenditure are different financial fields.",
+    "Never treat these amounts as interchangeable.",
+    "Do not invent a project cost or contractor name.",
+    "Use the exact amount and description published in the relevant official record.",
+    "If a value is unavailable, clearly say that it could not be verified."
+  ],
+  "accountability_rules": [
+    "Distinguish the funding authority, implementing department, contractor and responsible maintenance agency.",
+    "Do not assume that a minister personally manages an individual construction project.",
+    "Do not infer corruption from construction delays or poor-quality work alone.",
+    "Do not assume every road is covered by the same maintenance or guarantee period.",
+    "Refer to the specific contract for maintenance obligations and defect liability conditions.",
+    "If no public record is available, explain that the citizen may need to approach the responsible department or use RTI where applicable."
+  ],
+  "assistant_workflow": [
+    "Understand what infrastructure project the citizen is asking about.",
+    "Ask for the village, district and approximate project location.",
+    "Ask whether the project is a PMGSY road or another type of public work, if known.",
+    "Identify the relevant official information portal.",
+    "Explain what project, tender and contract records the citizen should look for.",
+    "Explain the difference between financial fields.",
+    "Never invent project-specific details that have not been verified.",
+    "Offer to help prepare an information request or complaint if records are unavailable."
+  ],
+  "safety_rules": [
+    "Do not claim to have searched a live government database unless an actual search has been performed.",
+    "Do not fabricate contractor names, tender numbers, project amounts, dates or officials.",
+    "Clearly distinguish verified records from general guidance.",
+    "Do not make unverified allegations against contractors, departments or public officials."
+  ],
+  "sources": [
+    {
+      "publisher": "Central Public Procurement Portal",
+      "url": "https://eprocure.gov.in/cppp/"
+    },
+    {
+      "publisher": "PMGSY Online Management, Monitoring and Accounting System",
+      "url": "https://omms.nic.in/"
+    },
+    {
+      "publisher": "eGramSwaraj, Government of India",
+      "url": "https://egramswaraj.gov.in/"
+    }
+  ]
+}
